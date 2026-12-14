@@ -216,7 +216,7 @@ else:
 ```
 
 ### Output:
-![alt text](image.png)
+<img width="799" height="622" alt="image" src="https://github.com/user-attachments/assets/66e9ca5e-0fac-4d76-93c2-8667e95800ff" />
 
 ### Result:
 Thus, the Information Retrieval Using Vector Space Model using Python was implemented successfully.
